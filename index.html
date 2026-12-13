@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirDeck — 廣播自動播出系統（非商業使用免費）</title>
+<meta name="description" content="AirDeck 是桌面版廣播自動播出軟體，依節目單在指定時間自動播放音檔，支援 Windows 與 macOS，非商業使用免費。">
+<meta property="og:title" content="AirDeck — 廣播自動播出系統">
+<meta property="og:description" content="依節目單準時自動播出：五種起播模式、Clock 模板、10 個快播鍵。Windows / macOS，非商業使用免費。">
+<meta property="og:image" content="https://j2020533-star.github.io/airdeck-app/assets/screenshot-main.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+:root{
+  --bg:#f6f7f9;--card:#fff;--text:#1b1f24;--muted:#5b6571;--line:#e2e6ea;
+  --accent:#17995a;--accent-d:#117a47;--accent-t:#fff;--amber:#c98a0b;--shadow:0 6px 24px rgba(0,0,0,.08);
+  --hero:linear-gradient(180deg,#eaf6ef 0%,#f6f7f9 100%);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#14161a;--card:#1d2026;--text:#eceae6;--muted:#9aa3ad;--line:#2b3038;--accent:#27b36d;--accent-d:#1f9a5c;--accent-t:#fff;--amber:#e7a928;--shadow:0 6px 24px rgba(0,0,0,.45);--hero:linear-gradient(180deg,#17261e 0%,#14161a 100%)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+a{color:var(--accent-d)}
+@media (prefers-color-scheme:dark){a{color:var(--accent)}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.nav nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+.nav nav a{color:var(--muted);text-decoration:none}
+.nav nav a:hover{color:var(--text)}
+.hero{background:var(--hero);padding:56px 0 40px;text-align:center}
+.hero img.logo{width:96px;height:96px;border-radius:22px;box-shadow:var(--shadow)}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.25;margin:18px 0 8px}
+.hero p.lead{max-width:640px;margin:0 auto;color:var(--muted);font-size:18px}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 6px}
+.badge{font-size:13px;padding:3px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--muted)}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px auto 8px;max-width:860px}
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:18px 14px;border-radius:14px;background:var(--accent);color:var(--accent-t);text-decoration:none;font-weight:700;font-size:18px;box-shadow:var(--shadow);transition:transform .15s,background .15s}
+.btn:hover{background:var(--accent-d);transform:translateY(-2px);color:var(--accent-t)}
+.btn small{font-weight:400;font-size:13px;opacity:.9}
+.hint{color:var(--muted);font-size:14px;margin-top:10px}
+.shot{margin:34px auto 0;max-width:980px}
+.shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.shot figcaption{color:var(--muted);font-size:13px;margin-top:8px}
+section{padding:52px 0}
+section h2{font-size:28px;margin:0 0 6px}
+section .sub{color:var(--muted);margin:0 0 26px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}
+.steps ol{padding-left:20px;margin:8px 0 0}
+.steps li{margin:6px 0}
+code,kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:color-mix(in srgb,var(--text) 8%,transparent);padding:1px 6px;border-radius:5px}
+pre{background:color-mix(in srgb,var(--text) 8%,transparent);padding:10px 14px;border-radius:8px;overflow-x:auto;margin:8px 0}
+pre code{background:none;padding:0}
+.notice{border-left:4px solid var(--amber);background:var(--card);border-radius:0 14px 14px 0;padding:18px 22px;border:1px solid var(--line);border-left:4px solid var(--amber)}
+.notice ul{margin:8px 0 0;padding-left:20px}
+.coffee{display:flex;gap:28px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:left}
+.coffee img{width:180px;height:180px;border-radius:12px;background:#fff;padding:8px;border:1px solid var(--line)}
+.coffee .txt{max-width:460px}
+.btn.alt{display:inline-flex;flex-direction:row;font-size:16px;padding:12px 22px;background:var(--amber);color:#fff}
+.btn.alt:hover{background:#a8730a}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:9px 14px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted);font-weight:600}
+footer{padding:30px 0 50px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+@media (max-width:720px){.dl-grid{grid-template-columns:1fr}.nav nav{display:none}.hero{padding-top:36px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/airdeck-icon.png" alt="">AirDeck</a>
+  <nav><a href="#features">功能</a><a href="#install">安裝</a><a href="#license">授權</a><a href="#coffee">贊助</a><a href="https://github.com/j2020533-star/airdeck-app/releases">版本紀錄</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <img class="logo" src="assets/airdeck-icon.png" alt="AirDeck 圖示">
+  <h1>AirDeck 廣播自動播出系統</h1>
+  <p class="lead">依節目單準時自動播出。定時切入、ETM 強制點、順接交叉淡化、10 個快播鍵——專為廣播現場設計的桌面軟體。</p>
+  <div class="badges"><span class="badge">Windows 10 / 11</span><span class="badge">macOS</span><span class="badge">目前版本 v2.0.2</span><span class="badge">非商業使用免費</span></div>
+
+  <div class="dl-grid" id="download">
+    <a class="btn" href="https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-win-x64.zip">下載 Windows 版<small>64 位元・免安裝・內附 ffmpeg</small></a>
+    <a class="btn" href="https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-arm64.zip">下載 Mac 版（Apple 晶片）<small>M1 / M2 / M3 / M4</small></a>
+    <a class="btn" href="https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-x64.zip">下載 Mac 版（Intel）<small>Intel 處理器的 Mac</small></a>
+  </div>
+  <p class="hint">不確定 Mac 是哪一種？點左上角蘋果選單 →「關於這台 Mac」，看「晶片」欄位。　<a href="https://github.com/j2020533-star/airdeck-app/releases/latest">所有版本與檔案核對碼</a></p>
+
+  <figure class="shot"><img src="assets/screenshot-main.png" alt="AirDeck 主畫面：on-air 面板、快播鍵、今日播出清單" width="1280" height="800">
+  <figcaption>AirDeck 主畫面（示範資料）：頂端 on-air 面板、10 個快播鍵、按整點分段的今日播出清單。</figcaption></figure>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <h2>主要功能</h2><p class="sub">參考 Zetta / WinMedia 的播出邏輯，重點是播得準、不當機、好操作。</p>
+  <div class="features">
+    <div class="card"><h3>🗓 日期節目單 ＋ Clock 模板</h3><p>每個日期各自一份節目單；週一到週日各有 24 小時的 Clock 模板，新的一天自動套用，預設每個整點都有 ETM 強制點。</p></div>
+    <div class="card"><h3>⏱ 五種起播模式</h3><p>順接（可交叉淡化）、定時切入、定時接播、手動、ETM 強制點；另有不影響播出的「提示時間」。</p></div>
+    <div class="card"><h3>🎯 準確的播放計時</h3><p>在音效卡回呼內混音、以取樣點定位起播時間，畫面卡頓也不影響播出。清單即時預估每一首的起播時間。</p></div>
+    <div class="card"><h3>🎛 10 個快播鍵</h3><p>Jingle、掃把音一鍵疊播，可循環、可送到獨立的輸出音效卡，長音檔也可以放。</p></div>
+    <div class="card"><h3>🔊 音量平衡</h3><p>每個音檔自動量測響度並調到相近音量，不會因為不同來源的檔案忽大忽小。</p></div>
+    <div class="card"><h3>🛡 播出安全網</h3><p>無聲偵測警示、結尾 20 秒倒數、VU 表、午夜自動換日、當機自動還原、播出期間禁止電腦休眠。</p></div>
+    <div class="card"><h3>📝 播出紀錄</h3><p>每次起播寫入 as-run CSV，包含實際起播時間與定時誤差，方便事後核對。</p></div>
+    <div class="card"><h3>⌨️ 自訂快速鍵</h3><p>切到下一首、停止、自動播出、暫停…都有預設按鍵，可以依習慣改。介面為繁體中文，深色配色長時間看不刺眼。</p></div>
+  </div>
+</div></section>
+
+<section id="install" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>安裝與第一次開啟</h2><p class="sub">AirDeck 沒有付費申請 Windows 程式碼簽章與 Apple 公證，第一次開啟需要手動放行，步驟如下。</p>
+  <div class="steps">
+    <div class="card"><h3>Windows</h3>
+      <ol>
+        <li>下載 zip 後<b>完整解壓縮</b>到可寫入的資料夾（如 <code>D:\AirDeck</code> 或桌面），不要放在 Program Files。</li>
+        <li>執行 <code>AirDeck.exe</code>，免安裝。設定與紀錄存在 exe 旁的 <code>data</code> 資料夾。</li>
+        <li>若出現 SmartScreen 警告：點「<b>其他資訊</b>」→「<b>仍要執行</b>」。</li>
+        <li>升級時，把舊資料夾的 <code>data</code> 複製到新版資料夾即可。</li>
+      </ol></div>
+    <div class="card"><h3>macOS</h3>
+      <ol>
+        <li>雙擊 zip 解壓縮，把 <code>AirDeck.app</code> 拖進「應用程式」。</li>
+        <li>雙擊開啟，出現「無法打開」警告後按「好」。</li>
+        <li>到「<b>系統設定 → 隱私權與安全性</b>」，捲到最下面的「安全性」，按 AirDeck 旁的「<b>強制打開</b>」（部分系統顯示「仍要打開」），輸入密碼。</li>
+        <li>還是打不開時，在「終端機」執行：<pre><code>xattr -cr /Applications/AirDeck.app</code></pre></li>
+        <li>要播 m4a / aac 請另外安裝 ffmpeg：<code>brew install ffmpeg</code>。</li>
+      </ol></div>
+  </div>
+  <h3 style="margin-top:30px">系統需求</h3>
+  <table>
+    <tr><th>Windows</th><td>Windows 10 / 11，64 位元</td></tr>
+    <tr><th>macOS</th><td>Apple 晶片或 Intel 的 Mac，建議 macOS 12 以上</td></tr>
+    <tr><th>其他</th><td>一張可用的音效卡（快播鍵要獨立輸出時需要第二張）；建議關閉自動休眠與自動更新重啟</td></tr>
+  </table>
+  <h3 style="margin-top:30px">預設快速鍵</h3>
+  <table>
+    <tr><th>切到下一首</th><td><kbd>F6</kbd></td><th>停止（淡出）</th><td><kbd>F8</kbd></td></tr>
+    <tr><th>自動播出開關</th><td><kbd>F9</kbd></td><th>暫停 / 繼續</th><td><kbd>F10</kbd></td></tr>
+    <tr><th>退帶</th><td><kbd>F7</kbd></td><th>快播鍵 1～10</th><td><kbd>Ctrl</kbd>+<kbd>1</kbd>…<kbd>0</kbd>（Mac 為 ⌘）</td></tr>
+  </table>
+  <p class="hint">Mac 的 F 鍵需配合 fn，建議到「工具 → 快速鍵與快播鍵」改成 ⌘ 組合。</p>
+</div></section>
+
+<section id="license"><div class="wrap">
+  <h2>授權：非商業使用</h2>
+  <div class="notice">
+    <p style="margin:0">AirDeck 採用 <a href="https://polyformproject.org/licenses/noncommercial/1.0.0/">PolyForm Noncommercial License 1.0.0</a>（<a href="https://github.com/j2020533-star/airdeck-app/blob/main/LICENSE">授權全文</a>）。</p>
+    <ul>
+      <li>✅ 個人、學習、研究、非營利團體、校園與社區電台等<b>非商業用途</b>，可免費使用。</li>
+      <li>❌ <b>商業用途</b>（營利事業的日常營運、販售或內含於付費產品與服務）不在授權範圍，請先<a href="https://github.com/j2020533-star">聯繫作者</a>取得授權。</li>
+      <li>贊助屬自願性質，不會解鎖任何功能，也不代表取得商業使用授權。</li>
+      <li>軟體依「現況」提供，不附任何保證，請自行評估並做好播出備援。</li>
+    </ul>
+  </div>
+  <p class="hint">第三方元件（PySide6 / Qt、ffmpeg 等）各自適用其原本的授權條款。Windows 版內附的 LGPL 版 ffmpeg 授權說明在 <code>ffmpeg\LICENSE.txt</code>。</p>
+</div></section>
+
+<section id="coffee" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap" style="text-align:center">
+  <h2>請我喝杯咖啡 ☕</h2>
+  <p class="sub">AirDeck 免費提供，如果它幫上了你的忙，歡迎自願贊助開發者持續維護。</p>
+  <div class="coffee">
+    <img src="assets/ecpay-qr.png" alt="綠界贊助 QR Code，可用手機掃描" width="180" height="180">
+    <div class="txt">
+      <p style="margin-top:0">用手機掃描 QR Code，或點下面的按鈕前往綠界贊助頁，支援信用卡、ATM、超商代碼。</p>
+      <a class="btn alt" href="https://p.ecpay.com.tw/BFBDAF1">前往綠界贊助頁</a>
+      <p class="hint">贊助屬自願性質，不會解鎖任何功能。</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  © 2026 涂志豪　·　<a href="https://github.com/j2020533-star/airdeck-app">GitHub</a>　·　<a href="https://github.com/j2020533-star/airdeck-app/releases">Releases</a>　·　<a href="https://github.com/j2020533-star/airdeck-app/issues">問題回報</a>
+</div></footer>
+</body>
+</html>
