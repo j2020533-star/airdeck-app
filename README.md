@@ -10,13 +10,13 @@ AirDeck 是一套桌面版的**廣播自動播出軟體**：依「節目單」�
 
 ## 下載
 
-最新版本：**v3.0.10**（2026-12-18）。Windows 版 v3.0.10 已正式上架，可由下方連結下載；**Mac 版 v3.0.10 待補**，下方 Mac 連結目前提供的是舊版 v2.0.3。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
+最新版本：**v3.0.10**（2026-12-18）。Windows 版與 Mac Apple 晶片版 v3.0.10 已正式上架，可由下方連結下載；**Mac Intel 版 v3.0.10 待補**，下方 Intel 連結目前提供的是舊版 v2.0.3。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
 
 | 系統 | 下載 |
 |---|---|
 | Windows 10 / 11（64 位元，免安裝版，已內附 ffmpeg） | [AirDeck-win-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-win-x64.zip) |
-| macOS — Apple 晶片（M1 / M2 / M3 / M4）（v2.0.3，v3.0.10 待補） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-arm64.zip) |
-| macOS — Intel 晶片（v2.0.3，v3.0.10 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
+| macOS — Apple 晶片（M1 / M2 / M3 / M4） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-arm64.zip) |
+| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.10 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
 
 不確定 Mac 是哪一種？點左上角蘋果選單 → 「關於這台 Mac」，晶片欄位寫 Apple M… 就選 Apple 晶片，寫 Intel 就選 Intel。
 
