@@ -10,13 +10,13 @@ AirDeck 是一套桌面版的**廣播自動播出軟體**：依「節目單」�
 
 ## 下載
 
-最新版本：**v3.0.10**（2026-12-18）。Windows 版與 Mac Apple 晶片版 v3.0.10 已正式上架，可由下方連結下載；**Mac Intel 版 v3.0.10 待補**，下方 Intel 連結目前提供的是舊版 v2.0.3。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
+最新版本：**v3.0.11**（2026-12-19）。Windows 版 v3.0.11 已打包完成、Release 上架處理中，下方 Windows 連結目前下載的是 v3.0.10，上架後會自動指向 v3.0.11；Mac Apple 晶片版目前為 v3.0.10、Intel 版為 v2.0.3，**Mac 版 v3.0.11 待補**。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
 
 | 系統 | 下載 |
 |---|---|
 | Windows 10 / 11（64 位元，免安裝版，已內附 ffmpeg） | [AirDeck-win-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-win-x64.zip) |
-| macOS — Apple 晶片（M1 / M2 / M3 / M4） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-arm64.zip) |
-| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.10 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
+| macOS — Apple 晶片（M1 / M2 / M3 / M4，目前為 v3.0.10，v3.0.11 待補） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v3.0.10/AirDeck-mac-arm64.zip) |
+| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.11 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
 
 不確定 Mac 是哪一種？點左上角蘋果選單 → 「關於這台 Mac」，晶片欄位寫 Apple M… 就選 Apple 晶片，寫 Intel 就選 Intel。
 
@@ -28,7 +28,7 @@ AirDeck 是一套桌面版的**廣播自動播出軟體**：依「節目單」�
 - **五種起播模式**：順接（可設重疊秒數做交叉淡化）、定時切入、定時接播、手動、ETM 強制點；另有只做提示、不影響播出的「提示時間」。
 - **穩定的播放計時**：在音效卡回呼內混音，起播時間換算成取樣點，不靠畫面計時器，畫面卡頓不影響播出。
 - **10 個快播鍵（Hotkey Pad）**：Jingle、掃把音一鍵疊播，點一下播、再點一下停，右鍵可暫停/繼續與清除音檔；可設循環、可指定獨立的輸出音效卡、長度不限。
-- **播放清單 crossfade**：順接交接可交叉淡化（「工具 → 設定」開關與秒數，預設關、3 秒，S 曲線真的淡入淡出），狀態欄會標出「⤫ 交疊 N 秒」，ETM 整點照樣準時切。
+- **播放清單 crossfade**：順接交接與手動起播都可交叉淡化（「工具 → 設定」開關與秒數，預設關、3 秒，S 曲線真的淡入淡出；手動項目也可個別設定「與前曲重疊」），狀態欄會標出「⤫ 交疊 N 秒」，ETM 整點照樣準時切。
 - **音量平衡**：每個音檔自動量測響度並調到相近音量（可在設定中關閉或調整目標值）。
 - **播出輔助**：無聲偵測警示、結尾 20 秒倒數警示、VU 表、午夜自動換日、當機後自動還原、播出期間禁止電腦休眠。
 - **預估起播時間**：清單即時推算每一首的起播時間，並提示「將切斷前曲 / 空白 / 延後」多少秒。
@@ -104,6 +104,9 @@ AirDeck 免費提供，若覺得好用，歡迎自願贊助開發者持續維護
 手機掃描 QR Code 贊助
 
 ## 版本紀錄
+
+### v3.0.11
+- **手動的音檔也能用 crossfade**：手動模式可設定「與前曲重疊」，按播放 / F6 起播時與前一首 S 曲線交叉淡化；設定的 crossfade 也套用到手動，預估起播時間與狀態欄交疊標記跟著計算。
 
 ### v3.0.10
 - **crossfade 真的淡入淡出**：修正交疊起點落在音訊區塊邊界時完全不淡的問題；曲線改 S 曲線（前一首慢慢變小、下一首慢慢變大，中間不疊成全音量）。
