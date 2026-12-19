@@ -1,0 +1,13 @@
+# CLAUDE.md — airdeck-app
+
+開始前先讀 **HANDOVER.md**。
+
+AirDeck 公開下載 repo（Releases、README、GitHub Pages 下載頁），不含原始碼。
+
+## 工作規則
+- 開始前先 pull，先讀 `HANDOVER.md`。
+- 同一個分支一次只讓一個 agent 改；agent 輪流，不同時跑。
+- 在 `main` 上改說明與網頁；沒有志豪同意不建立或公開 Release、不推 tag，不 force push。
+- 每輪結束前更新 `HANDOVER.md`（需要時連 `CLAUDE.md`、`AGENTS.md` 一起），再 push。
+- 不把密碼、金鑰、token 明文寫進 repo 或設定檔。
+- 打包不在 GitHub Actions 做；下載檔名固定：`AirDeck-win-x64.zip`、`AirDeck-mac-arm64.zip`、`AirDeck-mac-x64.zip`。

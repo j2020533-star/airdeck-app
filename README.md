@@ -10,7 +10,7 @@ AirDeck 是一套桌面版的**廣播自動播出軟體**：依「節目單」�
 
 ## 下載
 
-最新版本：**v3.0.11**（2026-12-19）。Windows 版 v3.0.11 已打包完成、Release 上架處理中，下方 Windows 連結目前下載的是 v3.0.10，上架後會自動指向 v3.0.11；Mac Apple 晶片版目前為 v3.0.10、Intel 版為 v2.0.3，**Mac 版 v3.0.11 待補**。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
+最新版本：**v3.0.11**（2026-12-19）。Windows 版 v3.0.11 已正式上架，下方 Windows 連結可直接下載 v3.0.11；Mac Apple 晶片版目前為 v3.0.10、Intel 版為 v2.0.3，**Mac 版 v3.0.11 待補**。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
 
 | 系統 | 下載 |
 |---|---|
