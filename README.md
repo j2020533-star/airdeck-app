@@ -10,13 +10,13 @@ AirDeck 是一套桌面版的**廣播自動播出軟體**：依「節目單」�
 
 ## 下載
 
-最新版本：**v3.0.11**（2026-12-19）。Windows 版 v3.0.11 已正式上架，下方 Windows 連結可直接下載 v3.0.11；Mac Apple 晶片版目前為 v3.0.10、Intel 版為 v2.0.3，**Mac 版 v3.0.11 待補**。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
+最新版本：**v3.0.14**（2026-12-22）。Windows 版與 Mac Apple 晶片版 v3.0.14 已正式上架，下方 Windows 與 Mac Apple 晶片連結可直接下載 v3.0.14；Mac Intel 版目前為 v2.0.3。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
 
 | 系統 | 下載 |
 |---|---|
 | Windows 10 / 11（64 位元，免安裝版，已內附 ffmpeg） | [AirDeck-win-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-win-x64.zip) |
-| macOS — Apple 晶片（M1 / M2 / M3 / M4，目前為 v3.0.10，v3.0.11 待補） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v3.0.10/AirDeck-mac-arm64.zip) |
-| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.11 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
+| macOS — Apple 晶片（M1 / M2 / M3 / M4，v3.0.14） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-arm64.zip) |
+| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.14 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
 
 不確定 Mac 是哪一種？點左上角蘋果選單 → 「關於這台 Mac」，晶片欄位寫 Apple M… 就選 Apple 晶片，寫 Intel 就選 Intel。
 
@@ -104,6 +104,11 @@ AirDeck 免費提供，若覺得好用，歡迎自願贊助開發者持續維護
 手機掃描 QR Code 贊助
 
 ## 版本紀錄
+
+### v3.0.14
+- **穩定度修正**：修 Muse 審查的中度 10 項（v3.0.12：淡出可縮短、定時項目不擋較早的 ETM、接播重新判斷、循環不空轉、停機時的 ETM、00:00 改模式、壞檔重試、檔案巡檢、播放中切換快播鍵循環、播出卡掉線監看）與中低 14 項（v3.0.14：同時到點的切入不疊播、「與前曲重疊」上限、crossfade 途中暫停 / 繼續、ETM 目標打不開、沒有音檔路徑的列、同檔名換檔後長度更新、快播鍵同路徑換檔、停用的整點 ETM、換 ON AIR 卡不切斷獨立快播鍵、換裝置失敗自動換回、播出中的列保護、編輯後保留選取、重複開啟只留一個、大量加入音檔不卡畫面）。
+- **單首從頭循環**：只有一首能播時，開「從頭循環」也會無縫接自己繼續播（v3.0.13 修正，併入本版發佈）。
+- v3.0.12、v3.0.13 沒有單獨發佈，內容都包含在 v3.0.14。Mac Apple 晶片版也一併更新到 v3.0.14。
 
 ### v3.0.11
 - **手動的音檔也能用 crossfade**：手動模式可設定「與前曲重疊」，按播放 / F6 起播時與前一首 S 曲線交叉淡化；設定的 crossfade 也套用到手動，預估起播時間與狀態欄交疊標記跟著計算。

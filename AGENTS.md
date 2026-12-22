@@ -11,3 +11,6 @@ AirDeck 公開下載 repo（Releases、README、GitHub Pages 下載頁），不�
 - 每輪結束前更新 `HANDOVER.md`（需要時連 `CLAUDE.md`、`AGENTS.md` 一起），再 push。
 - 不把密碼、金鑰、token 明文寫進 repo 或設定檔。
 - 打包不在 GitHub Actions 做；下載檔名固定：`AirDeck-win-x64.zip`、`AirDeck-mac-arm64.zip`、`AirDeck-mac-x64.zip`。
+
+## 目前狀態
+- 最新 Release：**v3.0.14**（2026-12-22），含 Windows 版 `AirDeck-win-x64.zip` 與 Mac Apple 晶片版 `AirDeck-mac-arm64.zip`，兩者都可由 `releases/latest/download/` 下載。Mac Intel 版仍為 v2.0.3。詳見 HANDOVER.md。
