@@ -10,13 +10,13 @@ AirDeck 是一套桌面版的**廣播自動播出軟體**：依「節目單」�
 
 ## 下載
 
-最新版本：**v3.0.16**（2026-12-23）。Windows 版與 Mac Apple 晶片版 v3.0.16 已正式上架，下方 Windows 與 Mac Apple 晶片連結可直接下載 v3.0.16；Mac Intel 版目前為 v2.0.3。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
+最新版本：**v3.0.17**（2026-12-23）。Windows 版與 Mac Apple 晶片版 v3.0.17 已正式上架，下方 Windows 與 Mac Apple 晶片連結可直接下載 v3.0.17；Mac Intel 版目前為 v2.0.3。　→ [Releases 頁面](https://github.com/j2020533-star/airdeck-app/releases/latest)
 
 | 系統 | 下載 |
 |---|---|
 | Windows 10 / 11（64 位元，免安裝版，已內附 ffmpeg） | [AirDeck-win-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-win-x64.zip) |
-| macOS — Apple 晶片（M1 / M2 / M3 / M4，v3.0.16） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-arm64.zip) |
-| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.16 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
+| macOS — Apple 晶片（M1 / M2 / M3 / M4，v3.0.17） | [AirDeck-mac-arm64.zip](https://github.com/j2020533-star/airdeck-app/releases/latest/download/AirDeck-mac-arm64.zip) |
+| macOS — Intel 晶片（v2.0.3，Intel 版 v3.0.17 待補） | [AirDeck-mac-x64.zip](https://github.com/j2020533-star/airdeck-app/releases/download/v2.0.3/AirDeck-mac-x64.zip) |
 
 不確定 Mac 是哪一種？點左上角蘋果選單 → 「關於這台 Mac」，晶片欄位寫 Apple M… 就選 Apple 晶片，寫 Intel 就選 Intel。
 
@@ -104,6 +104,12 @@ AirDeck 免費提供，若覺得好用，歡迎自願贊助開發者持續維護
 手機掃描 QR Code 贊助
 
 ## 版本紀錄
+
+### v3.0.17
+- **設定的 crossfade 秒數可以直接改**：以前要先勾選「播放清單 crossfade」才能改秒數，沒勾時秒數鎖在 3 秒；現在秒數隨時可以改，沒勾選時旁邊會提示，秒數會先存起來，勾選後生效（改秒數不會自動打勾）。
+- **勾選方框與不能改的欄位看得出來**：勾選方框加上淺色外框、打勾是琥珀色，不能改的欄位會變灰。
+- **Mac Apple 晶片版修正打開就閃退**：v3.0.16 的 Mac 版內附 Python 沒有執行權限，打開會直接結束，這一版已修正。
+- Windows 與 Mac Apple 晶片版都是 v3.0.17，含 v3.0.16 的全部修正。
 
 ### v3.0.16
 - **ETM 時間順序顛倒時提醒並自動排好**：較晚的 ETM 排在較早的上面時，較早的到點不會切；現在會提醒並自動把較早的 ETM 排到正確位置（v3.0.15）。

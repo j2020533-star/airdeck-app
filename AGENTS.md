@@ -13,4 +13,4 @@ AirDeck 公開下載 repo（Releases、README、GitHub Pages 下載頁），不�
 - 打包不在 GitHub Actions 做；下載檔名固定：`AirDeck-win-x64.zip`、`AirDeck-mac-arm64.zip`、`AirDeck-mac-x64.zip`。
 
 ## 目前狀態
-- 最新 Release：**v3.0.16**（2026-12-23），含 Windows 版 `AirDeck-win-x64.zip`（SHA256 `a9fe56ac3e7a0293a99a53f8a62412b5e5d02596087873b6b832f294c799bc36`）與 Mac Apple 晶片版 `AirDeck-mac-arm64.zip`（SHA256 `01cc6d6147cfaab9265064cb86012d54bbe1a37547554562a1d201669904125f`），兩者都可由 `releases/latest/download/` 下載。Mac Intel 版仍為 v2.0.3。詳見 HANDOVER.md。
+- 最新 Release：**v3.0.17**（2026-12-23），含 Windows 版 `AirDeck-win-x64.zip`（SHA256 `952b6abeb49a73d00531c0daea368ae0e805b0b0d2d641847a0dcc1e788f2903`）與 Mac Apple 晶片版 `AirDeck-mac-arm64.zip`（SHA256 `03937dcefc3b753ebadb0b2b6ec315cae77b5443f9460093cd5bf5bdb7e3d44e`），兩者都可由 `releases/latest/download/` 下載。Mac Intel 版仍為 v2.0.3。詳見 HANDOVER.md。
